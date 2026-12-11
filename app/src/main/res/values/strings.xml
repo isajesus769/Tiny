@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Tiny</string>
+    <string name="tile_label">Tiny Proxy</string>
+    <string name="notification_channel_name">Tiny Proxy Service</string>
+    <string name="notification_channel_desc">Shows live status and transfer stats while the local Telegram WebSocket proxy is running.</string>
+    <string name="notification_title_running">Tiny Proxy Active</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="fgs_subtype_proxy">Local MTProto-over-WebSocket proxy server started by the user to route Telegram client traffic over TLS WebSockets.</string>
+</resources>

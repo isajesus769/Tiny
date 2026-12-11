@@ -1,0 +1,6 @@
+{
+  "name": "Tiny",
+  "description": "Local Telegram MTProto-over-WebSocket proxy for Android with real-time network telemetry, DC diagnostics, custom routing, and bilingual Persian/English interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
